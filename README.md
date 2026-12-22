@@ -20,7 +20,7 @@ An advanced, beautifully designed flashcard study application for the **GCE Ordi
 
 Want to create your own version of this project with all the content and structure? Clone this Cosmic bucket and code repository to get started instantly:
 
-[![Clone this Project](https://img.shields.io/badge/Clone%20this%20Project-29abe2?style=for-the-badge&logo=cosmic&logoColor=white)](https://app.cosmicjs.com/projects/new?clone_bucket=6a329680cb5ebdc34732ff62&clone_repository=6a3297a0cb5ebdc34732ffcc)
+[![Clone this Project](https://img.shields.io/badge/Clone%20this%20Project-29abe2?style=for-the-badge&logo=cosmic&logoColor=white)](https://app.cosmicjs.com/projects/new?clone_bucket=6b2a2db9beb9c3fccbb9c944&clone_repository=6a3297a0cb5ebdc34732ffcc)
 
 ## Prompts
 
