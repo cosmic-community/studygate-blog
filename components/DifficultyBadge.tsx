@@ -1,0 +1,26 @@
+import { getMetafieldValue } from '@/lib/cosmic'
+
+interface DifficultyBadgeProps {
+  difficulty?: unknown
+}
+
+export default function DifficultyBadge({ difficulty }: DifficultyBadgeProps) {
+  const value = getMetafieldValue(difficulty)
+  if (!value) return null
+
+  const colorMap: Record<string, string> = {
+    Easy: 'bg-green-100 text-green-800',
+    Medium: 'bg-yellow-100 text-yellow-800',
+    Hard: 'bg-red-100 text-red-800',
+  }
+
+  const colors = colorMap[value] || 'bg-gray-100 text-gray-800'
+
+  return (
+    <span
+      className={`inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold ${colors}`}
+    >
+      {value}
+    </span>
+  )
+}
